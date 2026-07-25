@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register — Pagemark &amp; Ivy</title>
+</head>
+<body>
+
+<header>
+  <h1>Pagemark &amp; Ivy</h1>
+  <p>Online Book Store</p>
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="catalogue.html">Catalogue</a> |
+    <a href="login.html">Login</a> |
+    <a href="registration.html">Register</a> |
+    <a href="timetable.html">Timetable</a>
+  </nav>
+</header>
+
+<hr>
+
+<main>
+  <h2>Create Your Account</h2>
+  <p>Fill in the details below to open a Pagemark &amp; Ivy account.</p>
+
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Personal Details</legend>
+
+      <p>
+        <label for="first-name">First name:</label><br>
+        <input type="text" id="first-name" name="first_name" placeholder="Aditi" required autocomplete="given-name">
+      </p>
+
+      <p>
+        <label for="last-name">Last name:</label><br>
+        <input type="text" id="last-name" name="last_name" placeholder="Sharma" required autocomplete="family-name">
+      </p>
+
+      <p>
+        <label for="dob">Date of birth:</label><br>
+        <input type="date" id="dob" name="dob" required autocomplete="bday">
+      </p>
+
+      <p>
+        <label for="gender">Gender:</label><br>
+        <select id="gender" name="gender" required>
+          <option value="" selected disabled>Choose one</option>
+          <option value="female">Female</option>
+          <option value="male">Male</option>
+          <option value="nonbinary">Non-binary</option>
+          <option value="prefer-not">Prefer not to say</option>
+        </select>
+      </p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Contact &amp; Delivery</legend>
+
+      <p>
+        <label for="reg-email">Email address:</label><br>
+        <input type="email" id="reg-email" name="email" placeholder="you@example.com" required autocomplete="email">
+      </p>
+
+      <p>
+        <label for="reg-phone">Phone number:</label><br>
+        <input type="tel" id="reg-phone" name="phone" placeholder="+91 98765 43210" pattern="^\+?[0-9 ]{7,15}$" required autocomplete="tel">
+      </p>
+
+      <p>
+        <label for="reg-address">Delivery address:</label><br>
+        <textarea id="reg-address" name="address" rows="3" cols="40" placeholder="Flat, street, city, PIN code" required autocomplete="street-address"></textarea>
+      </p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Set a Password</legend>
+
+      <p>
+        <label for="reg-password">Password:</label><br>
+        <input type="password" id="reg-password" name="password" required minlength="8" autocomplete="new-password">
+      </p>
+
+      <p>
+        <label for="reg-password-confirm">Confirm password:</label><br>
+        <input type="password" id="reg-password-confirm" name="password_confirm" required minlength="8" autocomplete="new-password">
+        <br><small>Use at least 8 characters, mixing letters and numbers.</small>
+      </p>
+    </fieldset>
+
+    <p>
+      <input type="checkbox" id="terms" name="terms" required>
+      <label for="terms">I agree to the store's terms of service and privacy policy.</label>
+    </p>
+
+    <p>
+      <input type="checkbox" id="newsletter" name="newsletter">
+      <label for="newsletter">Send me new-arrival and staff-pick updates by email</label>
+    </p>
+
+    <p>
+      <input type="submit" value="Create Account">
+      <input type="reset" value="Clear Form">
+    </p>
+  </form>
+
+  <p>Already registered? <a href="login.html">Sign in</a></p>
+</main>
+
+<hr>
+
+<footer>
+  <p>&copy; 2026 Pagemark &amp; Ivy Book Store — WPL Mini Project</p>
+  <p>
+    <a href="index.html">Home</a> |
+    <a href="catalogue.html">Catalogue</a>
+  </p>
+</footer>
+
+</body>
+</html>

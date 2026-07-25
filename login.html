@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login — Pagemark &amp; Ivy</title>
+</head>
+<body>
+
+<header>
+  <h1>Pagemark &amp; Ivy</h1>
+  <p>Online Book Store</p>
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="catalogue.html">Catalogue</a> |
+    <a href="login.html">Login</a> |
+    <a href="registration.html">Register</a> |
+    <a href="timetable.html">Timetable</a>
+  </nav>
+</header>
+
+<hr>
+
+<main>
+  <h2>Borrower Sign In</h2>
+  <p>Sign in to reach your saved titles and order history.</p>
+
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Account Credentials</legend>
+
+      <p>
+        <label for="login-email">Email address:</label><br>
+        <input type="email" id="login-email" name="email" placeholder="you@example.com" required autocomplete="username">
+      </p>
+
+      <p>
+        <label for="login-password">Password:</label><br>
+        <input type="password" id="login-password" name="password" placeholder="Enter your password" required minlength="8" autocomplete="current-password">
+        <br><small>At least 8 characters.</small>
+      </p>
+
+      <p>
+        <input type="checkbox" id="remember-me" name="remember">
+        <label for="remember-me">Keep me signed in on this device</label>
+      </p>
+    </fieldset>
+
+    <p>
+      <input type="submit" value="Sign In">
+      <input type="reset" value="Clear">
+    </p>
+
+    <p><a href="#">Forgot password?</a></p>
+  </form>
+
+  <p>New to Pagemark &amp; Ivy? <a href="registration.html">Create an account</a>.</p>
+</main>
+
+<hr>
+
+<footer>
+  <p>&copy; 2026 Pagemark &amp; Ivy Book Store — WPL Mini Project</p>
+  <p>
+    <a href="index.html">Home</a> |
+    <a href="catalogue.html">Catalogue</a>
+  </p>
+</footer>
+
+</body>
+</html>
