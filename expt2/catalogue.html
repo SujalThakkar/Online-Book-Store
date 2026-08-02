@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catalogue — Pagemark &amp; Ivy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Pagemark &amp; Ivy</h1>
+  <p>Online Book Store</p>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="catalogue.html">Catalogue</a>
+    <a href="login.html">Login</a>
+    <a href="registration.html">Register</a>
+    <a href="timetable.html">Timetable</a>
+  </nav>
+</header>
+
+<hr>
+
+<main>
+  <h2>Full Catalogue</h2>
+  <p>42 titles on the shelf.</p>
+
+  <form action="#" method="get" class="filter-bar">
+    <div>
+      <label for="search">Search by title or author:</label>
+      <input type="search" id="search" name="q" placeholder="e.g. Ishiguro, Circe...">
+    </div>
+
+    <div>
+      <label for="genre-filter">Genre:</label>
+      <select id="genre-filter" name="genre">
+        <option value="">All genres</option>
+        <option value="fiction">Fiction</option>
+        <option value="fantasy">Fantasy</option>
+        <option value="non-fiction">Non-fiction</option>
+        <option value="science">Science</option>
+        <option value="biography">Biography</option>
+        <option value="poetry">Poetry</option>
+      </select>
+    </div>
+
+    <div>
+      <input type="submit" value="Apply">
+    </div>
+  </form>
+
+  <table border="1" cellpadding="6" cellspacing="0">
+    <caption>Book Catalogue — sorted by call number</caption>
+    <thead>
+      <tr>
+        <th scope="col">Call No.</th>
+        <th scope="col">Title</th>
+        <th scope="col">Author</th>
+        <th scope="col">Genre</th>
+        <th scope="col">ISBN</th>
+        <th scope="col">Price</th>
+        <th scope="col">Availability</th>
+        <th scope="col">Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>FIC-001</td>
+        <td>The Midnight Library</td>
+        <td>Matt Haig</td>
+        <td>Fiction</td>
+        <td>978-0-525-55948-1</td>
+        <td>&#8377;399</td>
+        <td>In stock</td>
+        <td><button type="button">Add to cart</button></td>
+      </tr>
+      <tr>
+        <td>FAN-014</td>
+        <td>Circe</td>
+        <td>Madeline Miller</td>
+        <td>Fantasy</td>
+        <td>978-0-316-55684-7</td>
+        <td>&#8377;450</td>
+        <td>In stock</td>
+        <td><button type="button">Add to cart</button></td>
+      </tr>
+      <tr>
+        <td>NF-032</td>
+        <td>Sapiens: A Brief History of Humankind</td>
+        <td>Yuval Noah Harari</td>
+        <td>Non-fiction</td>
+        <td>978-0-06-231609-7</td>
+        <td>&#8377;499</td>
+        <td>Low stock</td>
+        <td><button type="button">Add to cart</button></td>
+      </tr>
+      <tr>
+        <td>SCI-008</td>
+        <td>Klara and the Sun</td>
+        <td>Kazuo Ishiguro</td>
+        <td>Science Fiction</td>
+        <td>978-0-571-36487-9</td>
+        <td>&#8377;420</td>
+        <td>In stock</td>
+        <td><button type="button">Add to cart</button></td>
+      </tr>
+      <tr>
+        <td>FIC-022</td>
+        <td>Normal People</td>
+        <td>Sally Rooney</td>
+        <td>Fiction</td>
+        <td>978-1-984-82217-8</td>
+        <td>&#8377;350</td>
+        <td>Out of stock</td>
+        <td><button type="button" disabled>Notify me</button></td>
+      </tr>
+      <tr>
+        <td>BIO-011</td>
+        <td>Educated</td>
+        <td>Tara Westover</td>
+        <td>Biography</td>
+        <td>978-0-399-59050-4</td>
+        <td>&#8377;380</td>
+        <td>In stock</td>
+        <td><button type="button">Add to cart</button></td>
+      </tr>
+      <tr>
+        <td>POE-005</td>
+        <td>Milk and Honey</td>
+        <td>Rupi Kaur</td>
+        <td>Poetry</td>
+        <td>978-1-449-47441-3</td>
+        <td>&#8377;299</td>
+        <td>In stock</td>
+        <td><button type="button">Add to cart</button></td>
+      </tr>
+      <tr>
+        <td>FAN-027</td>
+        <td>The Name of the Wind</td>
+        <td>Patrick Rothfuss</td>
+        <td>Fantasy</td>
+        <td>978-0-7564-0407-9</td>
+        <td>&#8377;470</td>
+        <td>Low stock</td>
+        <td><button type="button">Add to cart</button></td>
+      </tr>
+      <tr>
+        <td>SCI-019</td>
+        <td>Project Hail Mary</td>
+        <td>Andy Weir</td>
+        <td>Science Fiction</td>
+        <td>978-0-593-13520-4</td>
+        <td>&#8377;460</td>
+        <td>In stock</td>
+        <td><button type="button">Add to cart</button></td>
+      </tr>
+      <tr>
+        <td>NF-041</td>
+        <td>Atomic Habits</td>
+        <td>James Clear</td>
+        <td>Non-fiction</td>
+        <td>978-0-7352-1129-2</td>
+        <td>&#8377;399</td>
+        <td>In stock</td>
+        <td><button type="button">Add to cart</button></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p><small>Showing 10 of 42 titles.</small></p>
+</main>
+
+<hr>
+
+<footer>
+  <p>&copy; 2026 Pagemark &amp; Ivy Book Store — WPL Mini Project</p>
+  <p>
+    <a href="index.html">Home</a> |
+    <a href="login.html">Login</a>
+  </p>
+</footer>
+
+</body>
+</html>
