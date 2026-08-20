@@ -1,0 +1,285 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap");
+
+:root {
+  --primary: #1f3a5f;
+  --primary-dark: #142338;
+  --accent: #c9962c;
+  --bg: #eef1f6;
+  --text: #2b2b2b;
+  --border: #d7deea;
+  --font-heading: "Playfair Display", Georgia, serif;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+}
+
+body {
+  background-color: var(--bg);
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* ---------- Navbar (Task 3) ---------- */
+.navbar-pagemark {
+  background-image: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.navbar-pagemark .navbar-brand {
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: 1.7em;
+  color: #ffffff !important;
+  letter-spacing: 0.02em;
+}
+
+.navbar-pagemark .navbar-brand small {
+  display: block;
+  font-family: Georgia, serif;
+  font-style: normal;
+  font-size: 0.42em;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #cfd8e6;
+}
+
+.navbar-pagemark .nav-link {
+  color: #eef1f6 !important;
+  font-weight: 600;
+  margin: 0 4px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.navbar-pagemark .nav-link:hover,
+.navbar-pagemark .nav-link.active {
+  color: var(--accent) !important;
+  border-color: var(--accent);
+}
+
+.navbar-pagemark .dropdown-menu {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.18);
+}
+
+.navbar-pagemark .dropdown-item:hover {
+  background-color: var(--bg);
+  color: var(--primary);
+}
+
+.navbar-pagemark .btn-search {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: #142338;
+}
+
+.navbar-pagemark .btn-search:hover {
+  background-color: #b1861f;
+  border-color: #b1861f;
+}
+
+.navbar-pagemark .form-control::placeholder {
+  color: #8a93a3;
+}
+
+/* ---------- Hero / buttons ---------- */
+.hero {
+  text-align: center;
+  padding: 34px 0 20px;
+}
+
+.hero h2 {
+  font-size: 2em;
+  color: var(--primary);
+  border-bottom: none;
+}
+
+.btn-pagemark-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+  border-radius: 30px;
+  font-weight: bold;
+  padding: 10px 26px;
+}
+
+.btn-pagemark-primary:hover {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: #142338;
+}
+
+.btn-pagemark-outline {
+  background-color: transparent;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+  border-radius: 30px;
+  font-weight: bold;
+  padding: 10px 26px;
+}
+
+.btn-pagemark-outline:hover {
+  background-color: var(--primary);
+  color: #fff;
+}
+
+/* ---------- Cards / grid (Task 2) ---------- */
+.card-pagemark {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+/* Only equal-height grid tiles (category tiles, staff-pick cards) opt into
+   height:100% via this separate class. Forms, dl blocks and other
+   free-height uses of .card-pagemark must NOT stretch to fill their flex
+   parent — doing so previously capped the registration/login form's box
+   short of its real content and let the sticky footer overlap it. */
+.card-grid-item {
+  height: 100%;
+}
+
+.card-pagemark:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.card-pagemark h3, .card-pagemark h5 {
+  color: var(--primary);
+}
+
+/* ---------- Circle avatars (Task 4) ---------- */
+.author-avatar {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border: 2px solid var(--accent);
+}
+
+.author-avatar-lg {
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  border: 3px solid var(--accent);
+}
+
+/* ---------- Sections ---------- */
+main section h2, main h2.section-title {
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 8px;
+  margin-bottom: 16px;
+}
+
+dl.card-pagemark {
+  background-color: #e2e8f2;
+  padding: 16px 22px;
+}
+
+dl dt {
+  font-weight: bold;
+  color: var(--primary);
+  margin-top: 10px;
+}
+
+dl dd {
+  margin: 2px 0 8px 20px;
+  color: #555555;
+}
+
+/* ---------- Forms ---------- */
+form.card-pagemark {
+  background: #fff;
+  padding: 24px 28px;
+}
+
+form.card-pagemark fieldset {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-bottom: 18px;
+  padding: 14px 18px;
+}
+
+form.card-pagemark legend {
+  color: var(--primary);
+  font-weight: bold;
+  font-size: 1rem;
+  width: auto;
+  padding: 0 8px;
+}
+
+form.card-pagemark label {
+  font-weight: bold;
+  color: var(--primary);
+}
+
+/* ---------- Pagination (Task 5) ---------- */
+.pagination .page-link {
+  color: var(--primary);
+  border-color: var(--border);
+}
+
+.pagination .page-item.active .page-link {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+.pagination .page-link:hover {
+  background-color: var(--bg);
+  color: var(--primary-dark);
+}
+
+/* ---------- Table ---------- */
+.table-pagemark thead th {
+  background-color: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+
+/* ---------- Footer ---------- */
+footer.footer-pagemark {
+  background-image: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  color: #fff;
+  padding: 28px 20px;
+  text-align: center;
+  margin-top: auto;
+}
+
+footer.footer-pagemark a {
+  color: #ffffff;
+  transition: color 0.15s ease;
+}
+
+footer.footer-pagemark a:hover {
+  color: var(--accent);
+}
+
+/* Sticky footer: min-height (not a fixed height:100%) so the body is free
+   to grow taller than the viewport when a page's content needs more room,
+   which keeps the footer below the content instead of overlapping it. */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.timetable-table th, .timetable-table td {
+  border: 2px solid #000;
+  padding: 14px;
+  text-align: center;
+  white-space: nowrap;
+}
